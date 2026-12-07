@@ -1,12 +1,30 @@
-# Origen Coco website templates
+# Origen Coco website
 
-Twelve homepage directions for Origen Coco (coconut and coir products, Pollachi, Tamil Nadu), built as static HTML.
-Open `index.html` to browse them. Each template is a self-contained page in this folder; photos and logos are in `assets/`.
+The live Origen Coco website (coconut and coir products, Pollachi, Tamil Nadu), built as static HTML
+from the Flagship template. Everything that is published is in `site/`:
 
-`brochures/` holds eight brochure templates (see `brochures/README.md`), and `signature/` holds the email signature page: it copies the signature with the HD logo (`signature/origen-coco-signature-logo-hd.png`), which email apps load from this site, so keep that file at the same address.
+- `site/index.html`: the homepage (Flagship).
+- `site/assets/`: photos and logos.
+- `site/brochures/`: the brochure gallery, browsable brochures and PDFs (see `site/brochures/README.md`).
+- `site/signature/`: the email signature page. Email apps load the HD logo
+  (`site/signature/origen-coco-signature-logo-hd.png`) from this site, so keep that file at the same address.
 
-`shanmuga-cocos/` is a separate project kept in the same repo: ten homepage templates and a working prototype for Shanmuga Cocos (coconut procurement). See `shanmuga-cocos/README.md`.
+## Hosting
 
-Hosted with GitHub Pages from the `main` branch.
+Hosted on Cloudflare Pages, connected to this repository's `main` branch:
 
-Before launch: connect the enquiry form to a form service, add the factory's exact map location and the social media account links.
+- Framework preset: None
+- Build command: (leave empty)
+- Build output directory: `site`
+
+Every push to `main` deploys; other branches get preview links.
+
+The other eleven homepage templates and their gallery were removed when Flagship was chosen
+(December 2026). They are still in the git history.
+
+`shanmuga-cocos/` is a separate project kept in the same repo: ten homepage templates and a working
+prototype for Shanmuga Cocos (coconut procurement). It is outside `site/`, so it is not published
+on the Origen Coco website. See `shanmuga-cocos/README.md`.
+
+Before launch: connect the enquiry form to a form service, add the factory's exact map location and
+the social media account links.
