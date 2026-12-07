@@ -1,13 +1,10 @@
 # Origen Coco website
 
-The live Origen Coco website (coconut and coir products, Pollachi, Tamil Nadu), built as static HTML
-from the Flagship template. Everything that is published is in `site/`:
+The Origen Coco website (coconut and coir products, Pollachi, Tamil Nadu): a static HTML site built on
+the finalized Flagship template. Everything that is published is in `site/`:
 
-- `site/index.html`: the homepage (Flagship).
-- `site/assets/`: photos and logos.
-- `site/brochures/`: the brochure gallery, browsable brochures and PDFs (see `site/brochures/README.md`).
-- `site/signature/`: the email signature page. Email apps load the HD logo
-  (`site/signature/origen-coco-signature-logo-hd.png`) from this site, so keep that file at the same address.
+- `site/index.html`: the homepage.
+- `site/assets/`: the photos and logo the homepage uses.
 
 ## Hosting
 
@@ -19,12 +16,11 @@ Hosted on Cloudflare Pages, connected to this repository's `main` branch:
 
 Every push to `main` deploys; other branches get preview links.
 
-The other eleven homepage templates and their gallery were removed when Flagship was chosen
-(December 2026). They are still in the git history.
+## Backup
 
-`shanmuga-cocos/` is a separate project kept in the same repo: ten homepage templates and a working
-prototype for Shanmuga Cocos (coconut procurement). It is outside `site/`, so it is not published
-on the Origen Coco website. See `shanmuga-cocos/README.md`.
+Everything that was removed when Flagship was finalized (December 2026) is on the
+`backup/before-flagship-launch` branch: the other eleven homepage templates and their gallery, the
+brochures, the email signature page, the unused photos and logos, and the Shanmuga Cocos project.
 
 Before launch: connect the enquiry form to a form service, add the factory's exact map location and
 the social media account links.
